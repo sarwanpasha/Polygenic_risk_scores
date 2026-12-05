@@ -1,0 +1,5 @@
+# outputs of the examples
+examples/dummy/
+examples/out/
+__pycache__/
+*.pyc
