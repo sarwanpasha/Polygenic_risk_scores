@@ -53,9 +53,9 @@ and `mr.mashr`; and the tools listed below. Each example script can be run on it
 
 ```bash
 cd examples
-./00_prepare_dummy_data.sh          # simulate genotypes, phenotypes, LD reference panel, GWAS summary statistics
-./02_prsice2.sh                     # one method: fit, score in the test set, evaluate (AD score vs memory score)
-./run_all_examples.sh               # all methods, then a summary table
+bash 00_prepare_dummy_data.sh      # simulate genotypes, phenotypes, LD reference panel, GWAS summary statistics
+bash 02_prsice2.sh                  # one method: fit, score in the test set, evaluate (AD score vs memory score)
+bash run_all_examples.sh           # all methods, then a summary table
 ```
 
 `simulate_data.py` creates 3,000 participants and a 1,000-person LD reference panel with 4,400 variants on 22 chromosomes in
